@@ -10,10 +10,7 @@ import nhatm.project.ecommerce_be.enums.Roles;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class Role {
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+public class Role extends BaseEntity{
 
     @Enumerated(EnumType.STRING)
     private Roles name;

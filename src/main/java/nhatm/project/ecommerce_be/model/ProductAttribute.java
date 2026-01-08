@@ -4,11 +4,7 @@ import jakarta.persistence.*;
 import nhatm.project.ecommerce_be.enums.ProductType;
 
 @Entity
-public class ProductAttribute {
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
-
+public class ProductAttribute extends BaseEntity {
     @Enumerated(EnumType.STRING)
     private ProductType type;
 

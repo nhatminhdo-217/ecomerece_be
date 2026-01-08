@@ -10,10 +10,7 @@ import nhatm.project.ecommerce_be.enums.Categories;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class Category {
-
-    @Id
-    private String id; //C0001
+public class Category extends BaseEntity{
 
     @Column(nullable = false)
     @Enumerated(EnumType.STRING)

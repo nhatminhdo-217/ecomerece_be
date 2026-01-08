@@ -14,9 +14,6 @@ import java.time.LocalDate;
 @Builder
 public class Coupon extends BaseEntity {
 
-    @Id
-    private String id;
-
     @Column(name = "coupon_type", nullable = false)
     @Enumerated(EnumType.STRING)
     private Coupons type;
